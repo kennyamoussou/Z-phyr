@@ -1,0 +1,45 @@
+ZÉPHYR — PARTAGE EN LIGNE FIGCRAFT
+==================================
+Document publié : Zéphyr — Nettoyage & Entretien — Maquette
+Serveur : wss://collab.craftapps.dev/  (serveur public gratuit de FigCraft)
+Fichier serveur : e66b550bf7838c46
+Publié le : 18 décembre 2026
+
+LIEN À PARTAGER (lecture seule — « Vue seule »)
+------------------------------------------------
+figcraft://join?server=wss://collab.craftapps.dev:443/&file=e66b550bf7838c46&token=1obrpGhh9bvnFLYhmfZbRw
+
+Toute personne qui ouvre ce lien dans FigCraft (application installée) voit la
+maquette en lecture seule : elle peut regarder, parcourir, présenter ; toute
+modification est refusée. C'est l'équivalent FigCraft du « Anyone with the link
+can view » de Figma.
+
+CONFIDENTIEL — NE PAS PARTAGER CES DEUX LIGNES
+-----------------------------------------------
+Lien d'édition (donne le droit de MODIFIER la maquette en ligne) :
+figcraft://join?server=wss://collab.craftapps.dev:443/&file=e66b550bf7838c46&token=mcwWzVXHm-0Mm1UHrCWwVA
+
+Jeton propriétaire (permet de gérer le fichier en ligne : renommer, révoquer
+les liens, supprimer du serveur) :
+TQm_OmOk5fu1SPVRsjSi8A
+
+GESTION
+-------
+- Dans l'application FigCraft sur cet ordinateur : Share ▸ Online (ou Home ▸ Online)
+  pour retrouver le fichier, voir ses liens, les révoquer ou le retirer du serveur.
+- Le fichier reste sur le serveur tant qu'il est ouvert au moins une fois tous
+  les 14 jours ; sinon il est supprimé automatiquement.
+- Serveur de prévisualisation, gratuit et sans garantie, stockage non chiffré :
+  ne pas y mettre de contenu confidentiel. Le fichier source reste
+  Zéphyr-website.figcraft sur ce disque.
+
+AUTRES FICHIERS DE PARTAGE
+--------------------------
+- exports\Zephyr-pour-Figma.fig : copie au format .fig à importer dans Figma
+  (File ▸ Import file) pour obtenir un vrai lien de partage Figma dans un
+  navigateur. Conversion expérimentale : vérifier le prototype après import.
+- exports\partage-lecture-seule\ : visionneuse HTML statique (index.html + 15 PNG)
+  à héberger sur un hébergement web (Netlify, Cloudflare Pages, Vercel, GitHub
+  Pages…) pour un lien qui s'ouvre dans n'importe quel navigateur sans FigCraft.
+
+[MAJ 19/12/2026] Fichier disque : header telephone refondu (barre blanche 390x68, logo a gauche, hamburger Bootstrap 'list' a droite ouvrant un menu par page avec 4 liens + bouton Nous contacter). PNG telephones et .fig re-exportes. La copie partagee en ligne ci-dessus est une version ANTERIEURE a cette refonte : republier pour la mettre a jour.

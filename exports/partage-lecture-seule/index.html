@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zéphyr — Nettoyage &amp; Entretien · Maquette</title>
+<meta name="description" content="Maquette du site Zéphyr — Nettoyage & Entretien : 5 pages en versions Desktop, Tablette et Téléphone.">
+<style>
+  :root{
+    --ink:#0B1215; --text:#3B474E; --muted:#6B7780; --brand:#04D0D6; --brand-dark:#0A9AA1;
+    --bg:#F5F6F6; --line:#E7EAEC; --white:#FFFFFF;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,"Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif;font-size:15px;line-height:1.6}
+  a{color:inherit}
+  .top{position:sticky;top:0;z-index:10;background:var(--white);border-bottom:1px solid var(--line)}
+  .top-in{max-width:1240px;margin:0 auto;padding:14px 20px;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+  .brand{display:flex;align-items:center;gap:12px;min-width:0}
+  .mark{width:34px;height:34px;background:var(--brand);flex:none;display:grid;place-items:center;color:var(--ink);font-weight:700;font-size:18px;line-height:1}
+  .brand strong{display:block;color:var(--ink);font-size:16px;line-height:1.25;font-weight:600}
+  .brand span{display:block;font-size:12px;color:var(--muted);line-height:1.3}
+  .badge{display:inline-flex;align-items:center;gap:8px;font-size:11px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--brand-dark);white-space:nowrap}
+  .badge::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--brand)}
+
+  .bar{background:var(--white);border-bottom:1px solid var(--line)}
+  .bar-in{max-width:1240px;margin:0 auto;padding:14px 20px;display:flex;align-items:center;justify-content:space-between;gap:14px 24px;flex-wrap:wrap}
+  .tabs{display:flex;gap:4px;flex-wrap:wrap}
+  .tabs button{appearance:none;border:1px solid transparent;background:transparent;color:var(--text);font:inherit;font-weight:500;font-size:14px;padding:8px 14px;cursor:pointer;border-radius:8px}
+  .tabs button:hover{background:var(--bg);color:var(--ink)}
+  .tabs button[aria-selected="true"]{background:var(--bg);color:var(--ink);font-weight:600;border-color:var(--line)}
+  .seg{display:inline-flex;border:1px solid var(--line);border-radius:8px;padding:3px;gap:2px;background:var(--white)}
+  .seg button{appearance:none;border:0;background:transparent;color:var(--text);font:inherit;font-size:13px;font-weight:500;padding:7px 13px;border-radius:6px;cursor:pointer;display:inline-flex;align-items:center;gap:8px}
+  .seg button:hover{color:var(--ink)}
+  .seg button[aria-selected="true"]{background:var(--ink);color:var(--white)}
+  .seg svg{width:15px;height:15px;flex:none}
+
+  main{max-width:1240px;margin:0 auto;padding:26px 20px 64px}
+  .meta{display:flex;align-items:baseline;justify-content:space-between;gap:12px 24px;flex-wrap:wrap;margin:0 auto 16px;max-width:1120px}
+  .meta h1{margin:0;color:var(--ink);font-size:20px;line-height:1.3;font-weight:600;letter-spacing:-.01em}
+  .meta p{margin:0;font-size:13px;color:var(--muted)}
+  .meta a{color:var(--brand-dark);font-weight:600;text-decoration:none}
+  .meta a:hover{text-decoration:underline}
+
+  .stage{display:flex;justify-content:center}
+  .device{background:var(--white);border:1px solid var(--line);box-shadow:0 18px 50px -24px rgba(11,18,21,.28);border-radius:0;overflow:hidden;max-width:100%;transition:width .18s ease}
+  .device img{display:block;width:100%;height:auto}
+  .device.desktop{width:1120px}
+  .device.tablette{width:640px}
+  .device.telephone{width:390px}
+
+  .hint{max-width:1120px;margin:22px auto 0;font-size:13px;color:var(--muted);display:flex;gap:10px;align-items:flex-start}
+  .hint svg{width:16px;height:16px;flex:none;margin-top:3px;color:var(--brand-dark)}
+
+  footer.site{border-top:1px solid var(--line);background:var(--white)}
+  .foot-in{max-width:1240px;margin:0 auto;padding:18px 20px;font-size:12.5px;color:var(--muted);display:flex;justify-content:space-between;gap:10px 24px;flex-wrap:wrap}
+  @media (max-width:700px){
+    .top-in{padding:12px 16px}
+    .bar-in{padding:12px 16px}
+    main{padding:20px 16px 48px}
+    .device.telephone{width:390px}
+    .device.tablette{width:100%}
+    .device.desktop{width:100%}
+  }
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="top-in">
+    <div class="brand">
+      <div class="mark" aria-hidden="true">Z</div>
+      <div>
+        <strong>Zéphyr — Nettoyage &amp; Entretien</strong>
+        <span>Maquette du site · Cotonou, Bénin</span>
+      </div>
+    </div>
+    <span class="badge">Lecture seule</span>
+  </div>
+</header>
+
+<div class="bar">
+  <div class="bar-in">
+    <nav class="tabs" aria-label="Pages" role="tablist" id="tabs">
+      <button role="tab" data-page="accueil">Accueil</button>
+      <button role="tab" data-page="services">Services</button>
+      <button role="tab" data-page="a-propos">À propos</button>
+      <button role="tab" data-page="contact">Contact</button>
+      <button role="tab" data-page="confidentialite">Confidentialité</button>
+    </nav>
+    <div class="seg" role="tablist" aria-label="Format d'écran" id="devices">
+      <button role="tab" data-device="desktop" title="Desktop · 1440 px">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="4" width="19" height="13" rx="1.5"/><path d="M8 20.5h8M12 17v3.5"/></svg>
+        Desktop
+      </button>
+      <button role="tab" data-device="tablette" title="Tablette · 768 px">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="2.5" width="14" height="19" rx="2"/><path d="M10.5 18.5h3"/></svg>
+        Tablette
+      </button>
+      <button role="tab" data-device="telephone" title="Téléphone · 390 px">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="2.5" width="10" height="19" rx="2"/><path d="M11 18.5h2"/></svg>
+        Téléphone
+      </button>
+    </div>
+  </div>
+</div>
+
+<main>
+  <div class="meta">
+    <h1 id="title">Accueil — Desktop</h1>
+    <p><span id="dims">1440 × 5008 px</span> · <a id="raw" href="01-accueil-desktop.png" target="_blank" rel="noopener">Ouvrir l'image en pleine résolution ↗</a></p>
+  </div>
+  <div class="stage">
+    <div class="device desktop" id="device">
+      <img id="shot" src="01-accueil-desktop.png" alt="Maquette Zéphyr — Accueil, version Desktop">
+    </div>
+  </div>
+  <p class="hint">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M12 11v5.5M12 7.6v.2"/></svg>
+    <span>Présentation statique de la maquette : 5 pages déclinées en Desktop (1440 px), Tablette (768 px) et Téléphone (390 px). Le fichier source modifiable n'est pas joint à ce lien.</span>
+  </p>
+</main>
+
+<footer class="site">
+  <div class="foot-in">
+    <span>© 2026 Zéphyr — Nettoyage &amp; Entretien · Maquette de démonstration</span>
+    <span>Inter · #04D0D6 · #0B1215</span>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var PAGES = [
+    {key:"accueil",        label:"Accueil",        file:"01-accueil"},
+    {key:"services",       label:"Services",       file:"02-services"},
+    {key:"a-propos",       label:"À propos",       file:"03-a-propos"},
+    {key:"contact",        label:"Contact",        file:"04-contact"},
+    {key:"confidentialite",label:"Confidentialité",file:"05-confidentialite"}
+  ];
+  var DEVICES = [
+    {key:"desktop",   label:"Desktop",   dims:"1440 px de large"},
+    {key:"tablette",  label:"Tablette",  dims:"768 px de large"},
+    {key:"telephone", label:"Téléphone", dims:"390 px de large"}
+  ];
+  var state = {page:"accueil", device:"desktop"};
+  var tabs = document.querySelectorAll("#tabs button");
+  var segs = document.querySelectorAll("#devices button");
+  var img = document.getElementById("shot");
+  var dev = document.getElementById("device");
+  var title = document.getElementById("title");
+  var dims = document.getElementById("dims");
+  var raw = document.getElementById("raw");
+
+  function find(list, key){ for(var i=0;i<list.length;i++){ if(list[i].key===key) return list[i]; } return list[0]; }
+
+  function render(){
+    var p = find(PAGES, state.page), d = find(DEVICES, state.device);
+    var src = p.file + "-" + d.key + ".png";
+    img.src = src;
+    img.alt = "Maquette Zéphyr — " + p.label + ", version " + d.label;
+    dev.className = "device " + d.key;
+    dev.style.width = (d.key==="desktop" ? "" : d.key==="tablette" ? "" : "");
+    title.textContent = p.label + " — " + d.label;
+    dims.textContent = d.dims;
+    raw.href = src;
+    tabs.forEach(function(b){ b.setAttribute("aria-selected", b.dataset.page===p.key ? "true":"false"); });
+    segs.forEach(function(b){ b.setAttribute("aria-selected", b.dataset.device===d.key ? "true":"false"); });
+    try{ history.replaceState(null, "", "#" + p.key + "/" + d.key); }catch(e){}
+    document.title = "Zéphyr — " + p.label + " (" + d.label + ") · Maquette";
+  }
+
+  tabs.forEach(function(b){ b.addEventListener("click", function(){ state.page = b.dataset.page; render(); }); });
+  segs.forEach(function(b){ b.addEventListener("click", function(){ state.device = b.dataset.device; render(); }); });
+
+  var h = (location.hash || "").replace(/^#/, "").split("/");
+  if(h[0] && PAGES.some(function(p){ return p.key===h[0]; })) state.page = h[0];
+  if(h[1] && DEVICES.some(function(d){ return d.key===h[1]; })) state.device = h[1];
+  render();
+})();
+</script>
+</body>
+</html>

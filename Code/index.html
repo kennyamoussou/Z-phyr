@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Zéphyr — Nettoyage professionnel à Cotonou | Maisons, bureaux, chantiers</title>
+  <meta name="description" content="Zéphyr nettoie vos maisons, bureaux et fins de chantier à Cotonou et dans ses environs. Une équipe formée, des produits écologiques et un devis gratuit sous 24 h.">
+  <meta name="theme-color" content="#04D0D6">
+  <meta property="og:title" content="Zéphyr — Nettoyage professionnel à Cotonou">
+  <meta property="og:description" content="Des espaces impeccables, sans que vous leviez le petit doigt. Devis gratuit sous 24 h.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fr_BJ">
+  <link rel="icon" type="image/png" href="assets/images/favicon.png">
+  <link rel="stylesheet" href="styles.css">
+  <script>document.documentElement.classList.add('js');</script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+<!-- Icônes SVG (sprite intégré pour fonctionner aussi en ouverture directe du fichier) -->
+<svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute;width:0;height:0;overflow:hidden" aria-hidden="true">
+  <symbol id="i-house" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"/> <path d="M3 10a2 2 0 0 1 .709-1.528l7-5.999a2 2 0 0 1 2.582 0l7 5.999A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/> <polyline points="12 6 12 12 16 14"/></symbol>
+  <symbol id="i-users" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/> <circle cx="9" cy="7" r="4"/> <path d="M22 21v-2a4 4 0 0 0-3-3.87"/> <path d="M16 3.13a4 4 0 0 1 0 7.75"/></symbol>
+  <symbol id="i-leaf" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/> <path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/></symbol>
+  <symbol id="i-credit-card" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="14" x="2" y="5" rx="2"/> <line x1="2" x2="22" y1="10" y2="10"/></symbol>
+  <symbol id="i-building-2" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 22V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v18Z"/> <path d="M6 12H4a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h2"/> <path d="M18 9h2a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-2"/> <path d="M10 6h4"/> <path d="M10 10h4"/> <path d="M10 14h4"/> <path d="M10 18h4"/></symbol>
+  <symbol id="i-hammer" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m15 12-8.373 8.373a1 1 0 1 1-3-3L12 9"/> <path d="m18 15 4-4"/> <path d="m21.5 11.5-1.914-1.914A2 2 0 0 1 19 8.172V7l-2.26-2.26a6 6 0 0 0-4.202-1.756L9 2.96l.92.82A6.18 6.18 0 0 1 12 8.4V10l2 2h1.172a2 2 0 0 1 1.414.586L18.5 14.5"/></symbol>
+  <symbol id="i-truck" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2"/> <path d="M15 18H9"/> <path d="M19 18h2a1 1 0 0 0 1-1v-3.65a1 1 0 0 0-.22-.624l-3.48-4.35A1 1 0 0 0 17.52 8H14"/> <circle cx="17" cy="18" r="2"/> <circle cx="7" cy="18" r="2"/></symbol>
+  <symbol id="i-brush" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m9.06 11.9 8.07-8.06a2.85 2.85 0 1 1 4.03 4.03l-8.06 8.08"/> <path d="M7.07 14.94c-1.66 0-3 1.35-3 3.02 0 1.33-2.5 1.52-2 2.02 1.08 1.1 2.49 2.02 4 2.02 2.2 0 4-1.8 4-4.04a3.01 3.01 0 0 0-3-3.02z"/></symbol>
+  <symbol id="i-wind" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12.8 19.6A2 2 0 1 0 14 16H2"/> <path d="M17.5 8a2.5 2.5 0 1 1 2 4H2"/> <path d="M9.8 4.4A2 2 0 1 1 11 8H2"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></symbol>
+  <symbol id="i-star" viewBox="0 0 24 24" fill="currentColor" stroke="none"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/> <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></symbol>
+  <symbol id="i-map-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/> <circle cx="12" cy="10" r="3"/></symbol>
+  <symbol id="i-message-square-text" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/> <path d="M13 8H7"/> <path d="M17 12H7"/></symbol>
+  <symbol id="i-file-text" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/> <path d="M14 2v4a2 2 0 0 0 2 2h4"/> <path d="M10 9H8"/> <path d="M16 13H8"/> <path d="M16 17H8"/></symbol>
+  <symbol id="i-shield-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/> <path d="m9 12 2 2 4-4"/></symbol>
+  <symbol id="i-chevron-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></symbol>
+  <symbol id="i-calendar-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 2v4"/> <path d="M16 2v4"/> <rect width="18" height="18" x="3" y="4" rx="2"/> <path d="M3 10h18"/> <path d="m9 16 2 2 4-4"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18"/> <path d="m6 6 12 12"/></symbol>
+  <symbol id="i-arrow-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/> <path d="m12 5 7 7-7 7"/></symbol>
+  <symbol id="i-arrow-up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/> <path d="M7 17 17 7"/></symbol>
+  <symbol id="i-send" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11z"/> <path d="m21.854 2.147-10.94 10.939"/></symbol>
+  <symbol id="i-sparkles" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"/> <path d="M20 3v4"/> <path d="M22 5h-4"/> <path d="M4 17v2"/> <path d="M5 18H3"/></symbol>
+  <symbol id="i-circle-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/> <path d="m9 12 2 2 4-4"/></symbol>
+  <symbol id="i-circle-check-big" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21.801 10A10 10 0 1 1 17 3.335"/> <path d="m9 11 3 3L22 4"/></symbol>
+  <symbol id="i-quote" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M16 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z"/> <path d="M5 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z"/></symbol>
+</svg>
+
+<a class="skip-link" href="#main">Aller au contenu principal</a>
+
+<!-- ===================== EN-TÊTE ===================== -->
+<header class="site-header" id="siteHeader">
+  <div class="container header-inner">
+    <a class="brand" href="index.html" aria-label="Zéphyr — Accueil">
+      <img src="assets/images/logo-zephyr.png" alt="Zéphyr — Nettoyage &amp; Entretien" width="124" height="41">
+    </a>
+    <button type="button" class="nav-toggle" id="navToggle" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="siteNav">
+      <span class="nav-toggle__bars" aria-hidden="true"><span></span><span></span><span></span></span>
+    </button>
+    <div class="nav-panel" id="siteNav">
+      <nav class="main-nav" aria-label="Navigation principale">
+        <a class="nav-link is-active" href="index.html" aria-current="page">Accueil</a>
+        <a class="nav-link" href="a-propos.html">À propos</a>
+        <a class="nav-link" href="services.html">Services</a>
+        <a class="nav-link" href="contact.html">Contact</a>
+      </nav>
+      <a class="btn btn--primary btn--header" href="contact.html"><span class="btn__label">Nous contacter</span></a>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ===================== HERO ===================== -->
+  <section class="hero hero--home" aria-labelledby="heroTitle">
+    <div class="container hero-inner">
+      <div class="hero-copy" data-reveal>
+        <span class="eyebrow">Nettoyage professionnel · Cotonou</span>
+        <h1 class="hero-title" id="heroTitle">Des espaces impeccables, sans que vous leviez le petit doigt.</h1>
+        <p class="hero-lead">Zéphyr nettoie vos maisons, bureaux et fins de chantier à Cotonou et dans ses environs. Une équipe formée, des produits écologiques et un devis gratuit sous 24 h.</p>
+        <div class="hero-actions">
+          <a class="btn btn--primary" href="contact.html"><span class="btn__label">Demander un devis gratuit</span></a>
+          <a class="btn btn--ghost" href="services.html"><span class="btn__label">Voir nos services</span></a>
+        </div>
+        <div class="social-proof">
+          <ul class="avatars" aria-hidden="true">
+            <li><img src="assets/images/avatar-aicha.jpg" alt="" width="38" height="38"></li>
+            <li><img src="assets/images/avatar-sandra.jpg" alt="" width="38" height="38"></li>
+            <li><img src="assets/images/avatar-mireille.jpg" alt="" width="38" height="38"></li>
+            <li><img src="assets/images/avatar-client.jpg" alt="" width="38" height="38"></li>
+          </ul>
+          <div class="rating">
+            <span class="stars stars--15" role="img" aria-label="Note de 5 étoiles sur 5">
+              <svg class="ico" aria-hidden="true" focusable="false"><use href="#i-star"></use></svg>
+              <svg class="ico" aria-hidden="true" focusable="false"><use href="#i-star"></use></svg>
+              <svg class="ico" aria-hidden="true" focusable="false"><use href="#i-star"></use></svg>
+              <svg class="ico" aria-hidden="true" focusable="false"><use href="#i-star"></use></svg>
+              <svg class="ico" aria-hidden="true" focusable="false"><use href="#i-star"></use></svg>
+            </span>
+            <p>Plus de 1 200 clients nous font confiance</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-collage" data-reveal style="--reveal-delay: 120ms">
+        <img class="hc--a" src="assets/images/hero-collage-1.jpg" alt="Deux agents Zéphyr nettoient les postes de travail dans un open space" width="211" height="249" fetchpriority="high">
+        <img class="hc--b" src="assets/images/hero-collage-2.jpg" alt="Agents Zéphyr en train de laver le sol d'une cuisine" width="216" height="210" fetchpriority="high">
+        <img class="hc--c" src="assets/images/hero-collage-3.jpg" alt="Aspiration du sol dans un bureau" width="216" height="208">
+        <img class="hc--d" src="assets/images/hero-collage-4.jpg" alt="Nettoyage des sols dans un bureau vitré" width="211" height="168">
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== BANDEAU CONFIANCE ===================== -->
+  <section class="trust" aria-label="Nos engagements">
+    <div class="container">
+      <ul class="trust-grid">
+        <li class="trust-item" data-reveal>
+          <svg class="ico" aria-hidden="true" focusable="false"><use href="#i-clock"></use></svg>
+          <h2 class="trust-title">Devis gratuit sous 24 h</h2>
+          <p>Un prix clair par écrit, sans engagement, en moins d'une journée.</p>
+        </li>
+        <li class="trust-item" data-reveal style="--reveal-delay: 70ms">
+          <svg class="ico" aria-hidden="true" focusable="false"><use href="#i-users"></use></svg>
+          <h2 class="trust-title">Une équipe formée et de confiance</h2>
+          <p>Des agents recrutés avec soin, formés et assurés.</p>
+        </li>
+        <li class="trust-item" data-reveal style="--reveal-delay: 140ms">
+          <svg class="ico" aria-hidden="true" focusable="false"><use href="#i-leaf"></use></svg>
+          <h2 class="trust-title">Des produits écologiques</h2>
+          <p>Sans solvant, respectueux de la peau, des enfants et des animaux.</p>
+        </li>
+        <li class="trust-item" data-reveal style="--reveal-delay: 210ms">
+          <svg class="ico" aria-hidden="true" focusable="false"><use href="#i-credit-card"></use></svg>
+          <h2 class="trust-title">Un paiement simple</h2>
+          <p>MTN Mobile Money, Moov Money, Celtiis Cash, espèces ou virement.</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ===================== À PROPOS (APERÇU) ===================== -->
+  <section class="about-preview" aria-labelledby="aboutPreviewTitle">
+    <div class="container about-preview__inner">
+      <figure class="about-preview__media" data-reveal>
+        <img src="assets/images/apropos-team.jpg" alt="Deux agents Zéphyr consultent une tablette dans un bureau" width="560" height="420" loading="lazy">
+      </figure>
+      <div class="about-preview__body" data-reveal style="--reveal-delay: 100ms">
+        <span class="eyebrow">À propos</span>
+        <h2 class="h2" id="aboutPreviewTitle">Une agence née à Cotonou pour redonner du souffle à vos espaces</h2>
+        <p class="about-preview__text">Fondée en 2019 par Carine Adjovi, ancienne responsable d'hôtellerie, Zéphyr est née d'une idée simple : un lieu propre change le quotidien. Aujourd'hui, 25 agents interviennent chez des particuliers, des commerces et des entreprises de Cotonou et des environs.</p>
+        <ul class="check-list">
+          <li><span class="check-bullet" aria-hidden="true"><svg class="ico" focusable="false"><use href="#i-check"></use></svg></span>Une équipe formée, assurée et recrutée avec références</li>
+          <li><span class="check-bullet" aria-hidden="true"><svg class="ico" focusable="false"><use href="#i-check"></use></svg></span>Des produits écologiques et biodégradables</li>
+          <li><span class="check-bullet" aria-hidden="true"><svg class="ico" focusable="false"><use href="#i-check"></use></svg></span>Des emplois locaux, avec une formation pour les jeunes diplômés</li>
+        </ul>
+        <a class="text-link-strong" href="a-propos.html">Découvrir notre histoire</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== SERVICES (APERÇU) ===================== -->
+  <section class="services-overview" aria-labelledby="servicesOverviewTitle">
+    <div class="container services-overview__inner">
+      <div class="section-head" data-reveal>
+        <span class="eyebrow">Services</span>
+        <h2 class="h2" id="servicesOverviewTitle">Un service adapté à chaque lieu</h2>
+        <p class="section-head__sub">Maisons, bureaux, chantiers : nous intervenons à Cotonou, Sèmè-Podji, Porto-Novo et Ouidah.</p>
+      </div>
+
+      <div class="services-grid">
+        <a class="service-card" href="services.html#nettoyage-domicile" data-reveal>
+          <span class="service-card__icon" aria-hidden="true"><svg class="ico" focusable="false"><use href="#i-house"></use></svg></span>
+          <h3 class="service-card__title">Nettoyage de domicile</h3>
+          <p class="service-card__text">Villa ou appartement, ponctuel ou régulier : retrouvez une maison propre sans y passer votre week-end.</p>
+        </a>
+        <a class="service-card" href="services.html#bureaux-commerces" data-reveal style="--reveal-delay: 80ms">
+          <span class="service-card__icon" aria-hidden="true"><svg class="ico" focusable="false"><use href="#i-building-2"></use></svg></span>
+          <h3 class="service-card__title">Bureaux et commerces</h3>
+          <p class="service-card__text">Boutiques, bureaux, restaurants, cliniques. Nos équipes interviennent avant l'ouverture ou après la fermeture.</p>
+        </a>
+        <a class="service-card" href="services.html#fin-de-chantier" data-reveal style="--reveal-delay: 160ms">
+          <span class="service-card__icon" aria-hidden="true"><svg class="ico" focusable="false"><use href="#i-hammer"></use></svg></span>
+          <h3 class="service-card__title">Fin de chantier</h3>
+          <p class="service-card__text">Poussière de ciment, peinture, résidus : livrez un chantier propre et prêt à habiter.</p>
+        </a>
+        <a class="service-card" href="services.html#demenagement" data-reveal>
+          <span class="service-card__icon" aria-hidden="true"><svg class="ico" focusable="false"><use href="#i-truck"></use></svg></span>
+          <h3 class="service-card__title">Déménagement</h3>
+          <p class="service-card__text">Remise en état avant ou après l'état des lieux, pour rendre ou recevoir un logement impeccable.</p>
+        </a>
+        <a class="service-card" href="services.html#canapes-matelas" data-reveal style="--reveal-delay: 80ms">
+          <span class="service-card__icon" aria-hidden="true"><svg class="ico" focusable="false"><use href="#i-brush"></use></svg></span>
+          <h3 class="service-card__title">Canapés et matelas</h3>
+          <p class="service-card__text">Un nettoyage en profondeur des tissus : taches, odeurs et poussière disparaissent.</p>
+        </a>
+        <a class="service-card" href="services.html#special-harmattan" data-reveal style="--reveal-delay: 160ms">
+          <span class="service-card__icon" aria-hidden="true"><svg class="ico" focusable="false"><use href="#i-wind"></use></svg></span>
+          <h3 class="service-card__title">Spécial harmattan</h3>
+          <p class="service-card__text">Un grand nettoyage de saison pour débarrasser votre intérieur de la poussière et des traces de l'harmattan.</p>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== TÉMOIGNAGES ===================== -->
+  <section class="testimonials" aria-labelledby="testimonialsTitle">
+    <div class="container testimonials__inner">
+      <div class="section-head" data-reveal>
+        <span class="eyebrow">Témoignages</span>
+        <h2 class="h2" id="testimonialsTitle">Ce que nos clients disent de nous</h2>
+        <p class="section-head__sub">Des clients de Cotonou et des environs partagent leur expérience.</p>
+      </div>
+
+      <div class="testimonials-grid">
+        <article class="testimonial" data-reveal>
+          <span class="stars" role="img" aria-label="Note de 5 étoiles sur 5">
+            <svg class="ico" aria-hidden="true" focusable="false"><use href="#i-star"></use></svg>
+            <svg class="ico" aria-hidden="true" focusable="false"><use href="#i-star"></use></svg>
+            <svg class="ico" aria-hidden="true" focusable="false"><use href="#i-star"></use></svg>
+            <svg class="ico" aria-hidden="true" focusable="false"><use href="#i-star"></use></svg>
+            <svg class="ico" aria-hidden="true" focusable="false"><use href="#i-star"></use></svg>
+          </span>
+          <p class="testimonial__quote">« Ma villa était couverte de poussière après les travaux. En une journée, tout était impeccable. »</p>
+          <hr class="testimonial__sep">
+          <div class="testimonial__author">
+            <img src="assets/images/avatar-aicha.jpg" alt="" width="40" height="40" loading="lazy">
+            <div>
+              <span class="testimonial__name">Aïcha B.</span>
+              <span class="testimonial__role">Propriétaire — Fidjrossè</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="testimonial" data-reveal style="--reveal-delay: 90ms">
+          <span class="stars" role="img" aria-label="Note de 5 étoiles sur 5">
+            <svg class="ico" aria-hidden="true" focusable="false"><use href="#i-star"></use></svg>
+            <svg class="ico" aria-hidden="true" focusable="false"><use href="#i-star"></use></svg>
+            <svg class="ico" aria-hidden="true" focusable="false"><use href="#i-star"></use></svg>
+            <svg class="ico" aria-hidden="true" focusable="false"><use href="#i-star"></use></svg>
+            <svg class="ico" aria-hidden="true" focusable="false"><use href="#i-star"></use></svg>
+          </span>
+          <p class="testimonial__quote">« Une équipe ponctuelle et discrète. Je la recommande à toutes les entreprises du quartier. »</p>
+          <hr class="testimonial__sep">
+          <div class="testimonial__author">
+            <img src="assets/images/avatar-sandra.jpg" alt="" width="40" height="40" loading="lazy">
+            <div>
+              <span class="testimonial__name">Sandra K.</span>
+              <span class="testimonial__role">Boutique — Akpakpa</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="testimonial" data-reveal style="--reveal-delay: 180ms">
+          <span class="stars" role="img" aria-label="Note de 5 étoiles sur 5">
+            <svg class="ico" aria-hidden="true" focusable="false"><use href="#i-star"></use></svg>
+            <svg class="ico" aria-hidden="true" focusable="false"><use href="#i-star"></use></svg>
+            <svg class="ico" aria-hidden="true" focusable="false"><use href="#i-star"></use></svg>
+            <svg class="ico" aria-hidden="true" focusable="false"><use href="#i-star"></use></svg>
+            <svg class="ico" aria-hidden="true" focusable="false"><use href="#i-star"></use></svg>
+          </span>
+          <p class="testimonial__quote">« Le paiement par Mobile Money est très pratique, et le devis est arrivé le jour même. »</p>
+          <hr class="testimonial__sep">
+          <div class="testimonial__author">
+            <img src="assets/images/avatar-mireille.jpg" alt="" width="40" height="40" loading="lazy">
+            <div>
+              <span class="testimonial__name">Mireille T.</span>
+              <span class="testimonial__role">Responsable administrative — Calavi</span>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="rating-summary" data-reveal>
+        <span class="stars" role="img" aria-label="Note moyenne de 4,8 étoiles sur 5">
+          <svg class="ico" aria-hidden="true" focusable="false"><use href="#i-star"></use></svg>
+          <svg class="ico" aria-hidden="true" focusable="false"><use href="#i-star"></use></svg>
+          <svg class="ico" aria-hidden="true" focusable="false"><use href="#i-star"></use></svg>
+          <svg class="ico" aria-hidden="true" focusable="false"><use href="#i-star"></use></svg>
+          <svg class="ico" aria-hidden="true" focusable="false"><use href="#i-star"></use></svg>
+        </span>
+        <p>Note moyenne 4,8/5 · sur plus de 100 avis vérifiés</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FAQ ===================== -->
+  <section class="faq" id="faq" aria-labelledby="faqTitle">
+    <div class="container faq__inner">
+      <div class="section-head" data-reveal>
+        <span class="eyebrow">Questions fréquentes</span>
+        <h2 class="h2" id="faqTitle">Les questions que l'on nous pose souvent</h2>
+        <p class="section-head__sub">Une réponse claire avant de nous contacter.</p>
+      </div>
+
+      <div class="faq-list" data-reveal style="--reveal-delay: 80ms">
+        <div class="faq-item is-open">
+          <h3 class="faq-heading">
+            <button type="button" class="faq-question" id="faq-q1" aria-expanded="true" aria-controls="faq-a1">
+              <span>Faut-il fournir le matériel ?</span>
+              <span class="faq-chevron" aria-hidden="true"><svg class="ico ico--16" focusable="false"><use href="#i-chevron-down"></use></svg></span>
+            </button>
+          </h3>
+          <div class="faq-answer" id="faq-a1" role="region" aria-labelledby="faq-q1" aria-hidden="false">
+            <div class="faq-answer__inner"><p>Non. Nous apportons nos produits et nos équipements. Vous n'avez rien à préparer.</p></div>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <h3 class="faq-heading">
+            <button type="button" class="faq-question" id="faq-q2" aria-expanded="false" aria-controls="faq-a2">
+              <span>Que se passe-t-il en cas de casse ?</span>
+              <span class="faq-chevron" aria-hidden="true"><svg class="ico ico--16" focusable="false"><use href="#i-chevron-down"></use></svg></span>
+            </button>
+          </h3>
+          <div class="faq-answer" id="faq-a2" role="region" aria-labelledby="faq-q2" aria-hidden="true">
+            <div class="faq-answer__inner"><p>Notre assurance responsabilité civile prend en charge les dommages causés pendant l’intervention.</p></div>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <h3 class="faq-heading">
+            <button type="button" class="faq-question" id="faq-q3" aria-expanded="false" aria-controls="faq-a3">
+              <span>Comment obtenir un devis ?</span>
+              <span class="faq-chevron" aria-hidden="true"><svg class="ico ico--16" focusable="false"><use href="#i-chevron-down"></use></svg></span>
+            </button>
+          </h3>
+          <div class="faq-answer" id="faq-a3" role="region" aria-labelledby="faq-q3" aria-hidden="true">
+            <div class="faq-answer__inner"><p>Remplissez le formulaire ou écrivez-nous sur WhatsApp. Vous recevez un devis gratuit sous 24 h.</p></div>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <h3 class="faq-heading">
+            <button type="button" class="faq-question" id="faq-q4" aria-expanded="false" aria-controls="faq-a4">
+              <span>Quels moyens de paiement acceptez-vous ?</span>
+              <span class="faq-chevron" aria-hidden="true"><svg class="ico ico--16" focusable="false"><use href="#i-chevron-down"></use></svg></span>
+            </button>
+          </h3>
+          <div class="faq-answer" id="faq-a4" role="region" aria-labelledby="faq-q4" aria-hidden="true">
+            <div class="faq-answer__inner"><p>MTN MoMo, Moov Money, Celtiis Cash, espèces et virement bancaire.</p></div>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <h3 class="faq-heading">
+            <button type="button" class="faq-question" id="faq-q5" aria-expanded="false" aria-controls="faq-a5">
+              <span>Intervenez-vous le samedi ?</span>
+              <span class="faq-chevron" aria-hidden="true"><svg class="ico ico--16" focusable="false"><use href="#i-chevron-down"></use></svg></span>
+            </button>
+          </h3>
+          <div class="faq-answer" id="faq-a5" role="region" aria-labelledby="faq-q5" aria-hidden="true">
+            <div class="faq-answer__inner"><p>Oui, du lundi au samedi de 7h30 à 18h. Le dimanche est possible sur demande pour les chantiers et les bureaux.</p></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== CTA ===================== -->
+  <section class="cta" aria-labelledby="ctaTitle">
+    <div class="container">
+      <div class="cta-block" data-reveal>
+        <div class="cta-copy">
+          <span class="eyebrow">Prêt à démarrer ?</span>
+          <h2 class="cta-title" id="ctaTitle">Obtenez votre devis gratuit en 24 h</h2>
+          <p class="cta-text">Dites-nous ce que vous souhaitez nettoyer. Nous vous répondons par WhatsApp ou par e-mail avec un prix clair, sans engagement.</p>
+          <div class="cta-actions">
+            <a class="btn btn--primary" href="contact.html"><span class="btn__label">Demander un devis gratuit</span></a>
+            <a class="btn btn--ghost" href="https://wa.me/2290197446633?text=Bonjour%20Z%C3%A9phyr%2C%20je%20souhaite%20un%20devis" target="_blank" rel="noopener"><span class="btn__label">Écrire sur WhatsApp</span></a>
+          </div>
+        </div>
+        <figure class="cta-photo">
+          <img src="assets/images/cta-photo.jpg" alt="Un client Zéphyr au téléphone dans son bureau" width="480" height="300" loading="lazy">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ===================== PIED DE PAGE ===================== -->
+<footer class="site-footer">
+  <div class="container footer-top">
+    <div class="footer-brand">
+      <a class="footer-logo" href="index.html" aria-label="Zéphyr — Accueil">
+        <img src="assets/images/logo-zephyr.png" alt="Zéphyr — Nettoyage &amp; Entretien" width="118" height="39" loading="lazy">
+      </a>
+      <p class="footer-tagline">Nettoyage à Cotonou</p>
+      <a class="footer-contact-link" href="contact.html"><span>Nous contacter</span><span class="arrow" aria-hidden="true">→</span></a>
+    </div>
+
+    <nav class="footer-col" aria-label="Navigation de pied de page">
+      <p class="footer-heading">Navigation</p>
+      <a href="index.html">Accueil</a>
+      <a href="a-propos.html">À propos</a>
+      <a href="services.html">Services</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+
+    <div class="footer-col footer-col--contact">
+      <p class="footer-heading">Contact</p>
+      <a class="footer-line" href="mailto:kennyamoussou65@gmail.com?subject=Demande%20de%20devis%20Z%C3%A9phyr">
+        <svg class="ico ico--18" aria-hidden="true" focusable="false"><use href="#i-mail"></use></svg><span>kennyamoussou65@gmail.com</span>
+      </a>
+      <a class="footer-line" href="https://wa.me/2290197446633?text=Bonjour%20Z%C3%A9phyr%2C%20je%20souhaite%20un%20devis" target="_blank" rel="noopener">
+        <svg class="ico ico--18" aria-hidden="true" focusable="false"><use href="#i-phone"></use></svg><span>+229 01 97 44 66 33</span>
+      </a>
+      <a class="footer-line" href="https://www.google.com/maps/search/?api=1&amp;query=Haie+Vive+Cotonou" target="_blank" rel="noopener">
+        <svg class="ico ico--18" aria-hidden="true" focusable="false"><use href="#i-map-pin"></use></svg><span>Cotonou quartier Haie Vive, Cotonou</span>
+      </a>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <div class="container footer-bar">
+      <p>© 2026 Zéphyr. Tous droits réservés.</p>
+      <a href="confidentialite.html">Confidentialité</a>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
